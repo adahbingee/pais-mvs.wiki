@@ -175,8 +175,14 @@ There are 4 commands for our program.
 `TMVS.exe -a`
 
 ## Reconstruction `TMVS.exe -r`
-Run multi-view stereo reconstruction. The program will use the N-view matching points as the seed points from VisualSFM. When there are no seed points, it will run N-view matching algorithm by SIFT feature and perform N-view matching with epipolar constrain. 
+Run multi-view stereo reconstruction. 
+
+The program will use the N-view matching points as the seed points from VisualSFM. 
+
+When there are no seed points, it will run N-view matching algorithm by SIFT feature and perform N-view matching with epipolar constrain. 
+
 Note that the config.txt must be initialized.
+
 ```
 TMVS.exe -r input.nvm
 ```
