@@ -186,3 +186,12 @@ Note that the config.txt must be initialized.
 ```
 TMVS.exe -r input.nvm
 ```
+
+There 5 output files from reconstruction command.
+```init.mvs```` the initial seed points corrected by epipolar constrain.
+
+## Patch post-processing filtering `TMVS.exe -f`
+Run post-processing filtering after reconstruction. Note the filtering process only accept `mvs` file.
+```
+TMVS.exe -f exp.mvs
+```
