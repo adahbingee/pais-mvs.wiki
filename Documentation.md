@@ -189,7 +189,7 @@ TMVS.exe -r input.nvm
 
 There 5 output files from reconstruction command.
 
-`init.mvs` the input seed points from VisualSFM or preset.
+`init.mvs` the input seed points from VisualSFM.
 
 `seed.mvs` seed points after optimization.
 
