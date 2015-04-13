@@ -208,12 +208,16 @@ TMVS.exe -f exp.mvs
 ## MVS Viewer `TMVS.exe -v`
 Rendering result in PCL framework.
 
+press `h` to see help function.
+
 ```
 TMVS.exe -v exp.mvs
 ```
 
 ## MVS Viewer `TMVS.exe -a`
 Rendering result in PCL framework with expansion animation.
+
+press `h` to see help function.
 
 ```
 TMVS.exe -a exp.mvs
