@@ -18,7 +18,7 @@
 ## nvm file format
 NVM file is come from VisualSFM data structure. Here is the example of the data structure. The detail can be found in FileLoader.
 
-You can skip the calibration step and just use the Structure from Motion result output from VisualSFM.
+You can skip the calibration step and just use the Structure from Motion result output from [VisualSFM](http://ccwu.me/vsfm/).
 
 ```
 NVM_V3 
