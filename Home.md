@@ -45,3 +45,9 @@ Each list entry:
  * 0 for end of line
 
 ## nvm2 file format
+In the NVM file format, the camera principle point is assumed at the image center, and can't to be edit.
+
+NVM2 file specify the principle point(px, py) after focal length. Others the same.
+
+## mvs file format
+MVS file is saved in a binary way for internal use, for example: MVS viewer, patch filtering.
