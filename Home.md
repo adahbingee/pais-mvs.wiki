@@ -33,7 +33,7 @@ pawn0014.jpg    617.585876465 0.611485687162 0.135944898976 0.757586998462 0.183
 
 The first row shows the NVM file version.
 
-Third line "5" indicate there are 5 cameras in the following list.
+Third line `5` indicate there are 5 cameras in the following list.
 
 Each list entry:
 
@@ -43,3 +43,5 @@ Each list entry:
  * 3 elements vector (x y z) indicate camera center in world coordinate.
  * radial distortion parameter. The usage of parameter can be found in [camera projection](https://code.google.com/p/pais-mvs/source/browse/trunk/TMVS/mvs/camera.cpp#138).
  * 0 for end of line
+
+## nvm2 file format
