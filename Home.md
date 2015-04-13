@@ -64,6 +64,8 @@ ply is the point cloud model. Can be open using MeshLab.
 psr file is ready for the [Poisson surface reconstruction](http://www.cs.jhu.edu/~misha/Code/PoissonRecon/).
 
 # Config parameters
+config.txt should be placed in the same directory of main program.
+
 ```
 ### patch optimization configuration ###
 # patch radius (patch size = 2*radius+1)
