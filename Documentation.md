@@ -204,3 +204,17 @@ Run post-processing filtering after reconstruction. Note the filtering process o
 ```
 TMVS.exe -f exp.mvs
 ```
+
+## MVS Viewer `TMVS.exe -v`
+Rendering result in PCL framework.
+
+```
+TMVS.exe -v exp.mvs
+```
+
+## MVS Viewer `TMVS.exe -a`
+Rendering result in PCL framework with expansion animation.
+
+```
+TMVS.exe -a exp.mvs
+```
