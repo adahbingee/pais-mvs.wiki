@@ -188,7 +188,16 @@ TMVS.exe -r input.nvm
 ```
 
 There 5 output files from reconstruction command.
-```init.mvs```` the initial seed points corrected by epipolar constrain.
+
+`init.mvs` the input seed points from VisualSFM or preset.
+
+`seed.mvs` seed points after optimization.
+
+`exp.mvs` expansion point cloud.
+
+`exp.ply` expansion point cloud.
+
+`exp.psr` expansion point cloud.
 
 ## Patch post-processing filtering `TMVS.exe -f`
 Run post-processing filtering after reconstruction. Note the filtering process only accept `mvs` file.
