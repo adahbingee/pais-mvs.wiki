@@ -8,6 +8,8 @@
  * mvs file format
  * ply file format
  * psr file format
+* Config parameters
+* Command
 
 # Introduction
 1. Input / Output file format
@@ -164,3 +166,12 @@ maxFitness			10.0
 # default 0.0025*(cellsize*2)
 neighborRadiusScalar		0.01
 ```
+
+# command
+There are 4 commands for our program.
+`TMVS.exe -r`
+`TMVS.exe -f`
+`TMVS.exe -v`
+`TMVS.exe -a`
+
+## reconstruction `TMVS.exe -r`
